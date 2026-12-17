@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Module>
+<ModulePrefs title="classroom" />
+<Content type="html"><![CDATA[
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#139ee2">
+
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-coast-518e409b5.webp" fetchpriority="high">
+  <link rel="preload" as="script" href="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-intro-d12d7af36.js">
+  <link id="ui-skin" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-style-9e8da0e25.css">
+  <link id="phone-skin" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-city-509888f1c.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js"}}
+  </script>
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js" crossorigin>
+  <link rel="preload" as="script" href="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-island-7cf05f10d.js">
+  <link rel="preload" as="script" href="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-fleet-3f5cea553.js">
+  <link rel="preload" as="script" href="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-people-8cd51b4bd.js">
+  <link rel="preload" as="script" href="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-music-58e74bdc6.js">
+  <link rel="preload" as="script" href="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-games-74b402a0a.js">
+  <link rel="preload" as="script" href="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-city-75cf03993.js">
+  <link rel="preload" as="script" href="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-action-1953e85cd.js">
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true">
+    <defs>
+
+      <linearGradient id="foil" x1="0" x2="0" y1="0" y2="1">
+        <stop stop-color="#fff"/><stop offset=".65" stop-color="#fbfeff"/><stop offset="1" stop-color="#cee8eb"/>
+      </linearGradient>
+      <linearGradient id="sunset" x1="0" x2=".15" y1="0" y2="1">
+        <stop stop-color="#ffda42"/><stop offset=".47" stop-color="#ff9c12"/><stop offset="1" stop-color="#ff5839"/>
+      </linearGradient>
+      <path id="word" d="M126 8H49C23 8 11 21 11 45V87C11 109 22 118 43 118H101C118 118 126 107 126 89V51H66V75H88V88H49V39H126ZM133 8H235V39H204V118H165V39H133ZM241 8H343V39H312V118H273V39H241Z"/>
+      <path id="six" fill-rule="evenodd" d="M465 8H393C367 8 351 21 351 49V90C351 108 361 118 381 118H433C454 118 466 109 466 89V73C466 55 457 47 436 47H389C389 39 393 37 400 37H465ZM389 74V90H428V74Z"/>
+      <symbol id="logo" viewBox="0 0 532 148">
+        <g transform="translate(53 2) skewX(-19)" stroke-linejoin="round" paint-order="stroke fill">
+          <g stroke="#04182b" stroke-width="13" fill="#04182b">
+            <g transform="translate(0 13)"><use href="#word"/><use href="#six"/></g>
+            <use href="#word"/><use href="#six"/>
+          </g>
+          <g transform="translate(0 6)" fill="#1a475b"><use href="#word"/><use href="#six" fill="#aa3817"/></g>
+          <use href="#word" fill="url(#foil)" stroke="white" stroke-width="1.5"/>
+          <use href="#six" fill="url(#sunset)" stroke="#ffb42d" stroke-width="1.5"/>
+        </g>
+      </symbol>
+      <symbol id="island" viewBox="0 0 36 28"><path d="M1 18A17 17 0 0 1 35 18ZM2 21H34L32 23H4ZM7 26H29L25 28H11Z" fill="currentColor"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M14 5L21 12L14 19"/></symbol>
+      <symbol id="gear" viewBox="0 0 24 24"><path d="M9 3H15L16 6L19 5L22 10L19.5 12L22 14L19 19L16 18L15 21H9L8 18L5 19L2 14L4.5 12L2 10L5 5L8 6Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+      <symbol id="pad" viewBox="0 0 24 24"><path d="M8 6H16Q20 6 21 11L22 17Q21 21 18 18L15 15H9L6 18Q3 21 2 17L3 11Q4 6 8 6ZM6 11H10M8 9V13M15 12H15.2M18 10H18.2"/></symbol>
+      <symbol id="screen" viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></symbol>
+      <symbol id="audio" viewBox="0 0 24 24"><path d="M3 10V14M7.5 6V18M12 3V21M16.5 7V17M21 10V14"/></symbol>
+      <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M16.5 7.5L13.5 13.5L7.5 16.5L10.5 10.5Z"/></symbol>
+    </defs>
+  </svg>
+  <main id="app">
+    <canvas id="view" aria-label="Santa Isla 3D game world" tabindex="-1"></canvas>
+    <div id="cover" class="layer">
+      <div id="illustration" aria-hidden="true">
+        <img id="coast" src="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-coast-518e409b5.webp" fetchpriority="high" decoding="async" alt="">
+        <i class="glint headlight"></i><i class="glint glass"></i><i class="glint sun"></i>
+        <div class="flock"><b></b><b></b><b></b><b></b><b></b></div>
+      </div>
+      <h1 aria-label="GTT6 • Santa Isla">
+        <svg viewBox="0 0 532 148" class="logo" aria-hidden="true"><use href="#logo"/></svg>
+        <svg viewBox="0 0 365 102" class="signature" aria-hidden="true">
+          <g transform="translate(7 13) rotate(-5 180 42) skewX(-9)">
+            <path id="hand" d="M65 9C80 -10 43 -7 24 7C7 19 8 25 32 30C63 37 53 51 31 57C4 64 -10 49 15 45M88 28C81 15 59 31 60 46Q62 57 87 29Q73 59 95 44L109 22L103 47Q132 7 123 34Q111 62 142 33L158 1Q121 76 166 33M132 22L171 16M188 28C176 17 153 39 159 47Q164 54 186 26Q172 54 199 39M227 11Q253 3 275 4M255 5L234 54M214 56L253 50M291 23Q286 15 271 25C250 39 289 33 278 46Q270 56 257 50L269 40M291 42Q329 -6 313 4Q297 18 289 45Q286 58 307 39M337 27C326 15 304 36 308 48Q312 55 335 27Q319 59 352 36M34 79Q136 56 315 68Q234 67 173 81" fill="none" stroke="#051c34" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M65 9C80 -10 43 -7 24 7C7 19 8 25 32 30C63 37 53 51 31 57C4 64 -10 49 15 45M88 28C81 15 59 31 60 46Q62 57 87 29Q73 59 95 44L109 22L103 47Q132 7 123 34Q111 62 142 33L158 1Q121 76 166 33M132 22L171 16M188 28C176 17 153 39 159 47Q164 54 186 26Q172 54 199 39M227 11Q253 3 275 4M255 5L234 54M214 56L253 50M291 23Q286 15 271 25C250 39 289 33 278 46Q270 56 257 50L269 40M291 42Q329 -6 313 4Q297 18 289 45Q286 58 307 39M337 27C326 15 304 36 308 48Q312 55 335 27Q319 59 352 36M34 79Q136 56 315 68Q234 67 173 81" fill="none" stroke="#fff4b1" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>
+      </h1>
+      <section id="loading" aria-label="Loading">
+        <div class="load-progress">
+          <div class="load-meta"><span id="status" role="status">Loading…</span><span id="percent">0%</span></div>
+        <div id="track" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="bar"></div></div>
+        </div>
+        <button id="introSound" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#audio"/></svg><span>Play music</span></button>
+        <button id="retry" class="primary" hidden>Try again</button>
+        <noscript>Please enable JavaScript to play.</noscript>
+      </section>
+      <section id="menu" hidden aria-label="Main menu">
+        <div class="buttons">
+          <button id="start"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4L20 12L5 20Z" fill="currentColor"/></svg><span>Start story</span></button>
+          <button id="roam"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#compass"/></svg><span>Free roam</span></button>
+          <div class="districtPick"><button id="startPlace" aria-label="Switch free roam starting district"> <span>Start in</span><b>Vila das Cores</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 9 5-5M4 9l5 5M4 9h15M20 15l-5 5m5-5-5-5m5 5H5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div>
+          <div class="links">
+            <button data-open="controls"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#pad"/></svg>Controls</button>
+            <button data-open="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gear"/></svg>Settings</button>
+          </div>
+        </div>
+        <div class="utility">
+          <button id="qualityQuick" title="Select graphics preset">Ultra</button>
+          <button id="radio" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#audio"/></svg><span>Radio on</span></button>
+          <button id="fullscreen" aria-label="Toggle fullscreen" title="Toggle fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#screen"/></svg></button>
+        </div>
+      </section>
+    </div>
+    <script src="https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-intro-d12d7af36.js"></script>
+    <canvas id="hud" hidden aria-label="Mission, navigation and status"></canvas>
+    <div class="layer" id="recovery" hidden>
+      <div class="cinema"><div id="blackout"><b>LIGHTS OUT</b><span id="downplace"></span></div>
+      <div id="arrival"><span>LAS PALMAS</span><b>Santa Isla Medical Center</b></div></div>
+      <div id="fade"></div>
+    </div>
+    <section id="overlay" class="layer" hidden>
+      <div class="dialog">
+        <div class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#island"/></svg> Santa Isla <i></i> 2026</div>
+        <div id="pause" hidden>
+          <h2>Paused</h2>
+          <p id="current"></p>
+          <button id="resume" class="primary">Resume <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button id="restart" class="secondary">Restart mission</button>
+          <button id="skies" class="secondary" data-open="conditions">Time &amp; weather</button>
+          <div class="links">
+            <button data-open="controls"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#pad"/></svg>Controls</button>
+            <button data-open="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#gear"/></svg>Settings</button>
+          </div>
+          <button class="to-menu subtle">Exit to title</button>
+        </div>
+        <div id="conditions" hidden>
+          <h2>Time &amp; weather</h2>
+          <label class="row">Local time <input type="range" id="hour" min="0" max="23" step="1"><output id="timeReadout" for="hour"></output></label>
+          <div class="dayparts"><button data-day="6">Dawn</button><button data-day="12">Noon</button><button data-day="18">Sunset</button><button data-day="22">Night</button></div>
+          <div id="skyChoices"></div>
+          <p>Weather changes every five minutes in Free Roam.</p>
+          <button id="applySky" class="primary">Apply &amp; resume</button>
+          <button class="back subtle">Back</button>
+        </div>
+        <div id="settings" hidden>
+          <h2>Settings</h2>
+          <div class="row">Graphics <div class="group"><button id="medium">Medium</button><button id="ultra">Ultra</button></div></div>
+          <p id="quality-info"></p>
+          <label class="row">Look speed <input type="range" id="sense" min="0.3" max="2.5" step="0.1" value="1"></label>
+          <div class="row">Game audio <button id="sound">On</button></div>
+          <div class="row">Street dialogue <div class="group"><button id="talkFull">Full</button><button id="talkClean">Clean</button><button id="talkOff">Off</button></div></div>
+          <div class="row">Radio <button id="music">On</button></div>
+          <label class="row">Music volume <input type="range" id="mix" min="0" max="100" step="1" value="65"><output id="mixLevel" for="mix">65%</output></label>
+          <button class="back primary">Done <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+        <div id="controls" hidden>
+          <h2>Controls</h2>
+          <ul>
+            <li>Phone / jobs / GPS <b>I</b></li>
+            <li>Shops / buy or accept <b>K / Enter</b></li>
+            <li>Move / drive <b>W A S D</b></li>
+            <li>Look around <b>Mouse / Arrows</b></li>
+            <li>Walk toggle / sprint / crouch <b>V / Shift / C</b></li>
+            <li>Jump / vault / drift <b>Space</b></li>
+            <li>Take or leave cover <b>Q near a wall</b></li>
+            <li>Enter / exit vehicle <b>F or E</b></li>
+            <li>Roll / dance / med kit <b>Z / U / 9</b></li>
+            <li>Headlights / traction <b>H / B</b></li>
+            <li>Boost <b>W + Shift</b></li>
+            <li>Job / attraction / Brasil game <b>L</b></li>
+            <li>Map / live / zoom <b>M / L / Z</b></li>
+            <li>Start or leave activity <b>X</b></li>
+            <li>Bank route / Beach Dash <b>J / T</b></li>
+            <li>Service or food / bank <b>K / E</b></li>
+            <li>Doors or lift / exit <b>G / Backspace</b></li>
+            <li>Aim / attack <b>Right / Left click</b></li>
+            <li>Reload / select <b>R / 1 – 8 or scroll</b></li>
+            <li>Quick reload / suppressor <b>R in green / O</b></li>
+            <li>Weapon wheel <b>Hold Tab</b></li>
+            <li>Camera / pause <b>N / P or Esc</b></li>
+          </ul>
+          <button class="back primary">Back <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+        <div id="end" hidden>
+          <h2 id="outcome"></h2><p id="reason"></p>
+          <button id="again" class="primary"></button>
+          <button class="to-menu subtle">Exit to title</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+(() => {
+  const scripts = [
+    "https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-island-7cf05f10d.js",
+    "https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-fleet-3f5cea553.js",
+    "https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-people-8cd51b4bd.js",
+    "https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-music-58e74bdc6.js",
+    "https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-games-74b402a0a.js",
+    "https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-city-75cf03993.js",
+    "https://cdn.jsdelivr.net/gh/yozgoman/styles@eec3bf6115ef50791af980eb7b0df40d350bdca5/gtt6-v10-action-1953e85cd.js"
+];
+  const sequence = ["finish", "spatial", "engine", "beach", "bay", "lens", "batuque", "rig", "setlist", "palco", "speedway", "street", "ruas", "passeio", "baia", "feira", "bairro", "morro", "praca", "orla", "norte", "coachwork", "lacquer", "stream", "vehicles", "business", "saves", "catalog", "props", "wardrobe", "actors", "showroom", "city", "waterfront", "attractions", "dispatch", "contracts", "storefronts", "athletics", "clubs", "marina", "reef", "skydive", "circuit", "venues", "activities", "world", "player", "comet", "arsenal", "weapons", "crew", "povo", "ai", "missions", "boarding", "impacts", "voices", "audio", "combustion", "effects", "dials", "ui", "terrain", "runoff", "weather", "wildlife", "bankArt", "bank", "homes", "beachlife", "pets", "economy", "recovery", "main"];
+  const factories = Object.create(null);
+  const intro = window.intro;
+  document.getElementById('retry').onclick = () => location.reload();
+  const fail = error => {
+    console.error(error);
+    const msg = 'Game files unavailable. Check WebGL and access to cdn.jsdelivr.net, then try again.';
+    if(intro && document.getElementById('ui-skin')?.sheet)intro.fail(msg);
+    else{
+      document.body.style.cssText='margin:0;display:grid;align-content:center;justify-items:center;min-height:100vh;background:#06213a;color:white;font:600 16px system-ui';
+      const retry = document.createElement('button');
+      retry.textContent = 'Try again';retry.onclick=()=>location.reload();
+      retry.style.cssText='margin:22px;padding:12px 18px;background:#ffdb6b;color:#06213a;border:0;border-radius:7px';
+      document.body.replaceChildren(document.createTextNode(msg),retry);
+    }
+  };
+  if (!intro || !document.getElementById('ui-skin').sheet || !document.getElementById('phone-skin').sheet) {
+    fail(new Error('Missing title script or stylesheets.'));
+    return;
+  }
+  window.GTT6Modules=(name,assemble)=>{factories[name]=assemble};
+  let finished=0;
+  const tasks=scripts.map(src=>new Promise((resolve,reject)=>{
+    const s=document.createElement('script');
+    s.async=true;
+    s.onload=()=>{
+      finished++;
+      intro.progress(Math.floor(3*finished/scripts.length),'Loading game files…');
+      resolve();
+    };
+    s.onerror=()=>reject(new Error('Cannot download '+src));
+    s.src=src;
+    document.head.append(s);
+  }));
+  Promise.all([import('three'),...tasks]).then(async ([three])=>{
+    const modules={three};
+    for (const name of sequence) {
+      if(!factories[name])throw new Error('Missing game module '+name);
+      modules[name]=factories[name](modules);
+      delete factories[name];
+    }
+    delete window.GTT6Modules;
+    await modules.main.boot();
+  }).catch(fail);
+})();
+  </script>
+<!-- Sticky Bottom Center Ad (728x90) with Smooth Slide-Out and Reappearance -->
+<style>
+  /* Container: Bottom center, fixed, with overflow hidden */
+  #ad-container {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(728px, calc(100% - 20px)); /* 728px, 10px margin on mobile */
+    height: 90px;
+    background: rgba(0, 0, 0, 0.90);
+    display: none;
+    z-index: 99999;
+    border-radius: 0; /* Sharp corners */
+    overflow: hidden;
+    box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.45);
+    box-sizing: border-box;
+    transition: transform 0.5s ease-in-out; /* Smooth slide-in/out animation */
+  }
+
+  /* Slide-out animation */
+  #ad-container.hidden {
+    transform: translate(-50%, 100%); /* Slide down out of view */
+  }
+
+  #ad-iframe {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 745px; /* Updated width */
+    height: 90px; /* Updated height */
+    border: 0;
+    display: block;
+    overflow: hidden;
+    pointer-events: auto;
+    box-sizing: content-box;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  #ad-iframe::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  /* Close button with arrow */
+  #close-ad {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    background: #ff4d4d;
+    color: #fff;
+    border: none;
+    padding: 5px 9px;
+    font-size: 13px;
+    border-radius: 4px;
+    cursor: not-allowed;
+    opacity: 0.72;
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+  }
+  #close-ad.enabled {
+    cursor: pointer;
+    opacity: 1;
+  }
+  #close-ad::before {
+    content: '↓'; /* Down arrow for bottom ad */
+    margin-right: 4px;
+  }
+
+  /* Right mask for scrollbar */
+  #ad-right-mask {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 12px;
+    height: 100%;
+    pointer-events: none;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.9));
+    z-index: 99999;
+  }
+
+  /* Mobile adjustments */
+  @media (max-width: 440px) {
+    #ad-container {
+      width: calc(100% - 12px);
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 0; /* Sharp corners on mobile */
+    }
+    #ad-iframe {
+      width: 728px;
+    }
+  }
+</style>
+
+<div id="ad-container" aria-hidden="true" role="dialog" aria-label="Advertisement">
+  <iframe
+    id="ad-iframe"
+    src="https://script.google.com/macros/s/AKfycbzNG4z_PlG6Ke_bX5wSPKK2uBRB3IY9ouVzqM1shucYhSTvsJWRmyMyZaaC2z5S3ADN/exec"
+    width="768px"
+    height="95px"
+    scrolling="no"
+    frameborder="0"
+    sandbox="allow-scripts allow-popups allow-same-origin"
+  ></iframe>
+  <button id="close-ad" disabled>Close (12)</button>
+  <div id="ad-right-mask"></div>
+</div>
+
+<script>
+  (function () {
+    const showDelay = 2000; // 2 seconds delay before first show
+    const countdownStart = 12; // 12 seconds countdown
+    const reappearDelay = 150000; // 25 seconds before reappearance
+    const adContainer = document.getElementById('ad-container');
+    const closeBtn = document.getElementById('close-ad');
+
+    function showAd() {
+      // Show ad with smooth slide-in
+      adContainer.style.display = 'block';
+      adContainer.classList.remove('hidden');
+      adContainer.setAttribute('aria-hidden', 'false');
+
+      // Start countdown
+      let timeLeft = countdownStart;
+      closeBtn.textContent = `Close (${timeLeft})`;
+      closeBtn.disabled = true;
+      closeBtn.classList.remove('enabled');
+
+      const t = setInterval(() => {
+        timeLeft--;
+        if (timeLeft > 0) {
+          closeBtn.textContent = `Close (${timeLeft})`;
+        } else {
+          clearInterval(t);
+          closeBtn.disabled = false;
+          closeBtn.classList.add('enabled');
+          closeBtn.textContent = 'Close ↓';
+        }
+      }, 1000);
+    }
+
+    // Initial ad show
+    setTimeout(showAd, showDelay);
+
+    // Close with animation and schedule reappearance
+    closeBtn.addEventListener('click', () => {
+      if (closeBtn.disabled) return;
+      adContainer.classList.add('hidden');
+      adContainer.setAttribute('aria-hidden', 'true');
+      // Schedule reappearance without removing or reloading iframe
+      setTimeout(showAd, reappearDelay);
+    });
+  })();
+</script>
+</body>
+</html>
+
+]]></Content>
+</Module>
